@@ -1,1 +1,1 @@
-[CardCreator](#)
+[CardCreator](#CardCreator.js-Wiki)
